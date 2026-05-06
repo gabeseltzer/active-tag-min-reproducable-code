@@ -1,0 +1,8 @@
+[project]
+name = "active-tag-bool-repro"
+version = "0.0.0"
+description = "Minimal reproduction of behave bool active-tag matching bug"
+requires-python = ">=3.10"
+dependencies = [
+    "behave>=1.3.3",
+]
